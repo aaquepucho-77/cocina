@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cocina Virtual</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>🍪 Cocina Virtual</h1>
+        <p>Prepara galletas de jengibre combinando ingredientes, cantidades y tiempo de cocción.</p>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="panel">
+            <h2>Ingredientes</h2>
+
+            <label>Harina (gramos)</label>
+            <input type="number" id="harina" value="200">
+
+            <label>Azúcar (gramos)</label>
+            <input type="number" id="azucar" value="80">
+
+            <label>Jengibre (gramos)</label>
+            <input type="number" id="jengibre" value="20">
+
+            <label>Mantequilla (gramos)</label>
+            <input type="number" id="mantequilla" value="100">
+
+            <label>Huevo (unidades)</label>
+            <input type="number" id="huevo" value="1">
+
+            <label>Polvo de hornear (gramos)</label>
+            <input type="number" id="polvo" value="5">
+
+            <h3>Ingredientes extra</h3>
+
+            <label>
+                <input type="checkbox" id="chocolate">
+                Chocolate
+            </label>
+
+            <label>
+                <input type="checkbox" id="aji">
+                Ají picante
+            </label>
+
+            <label>
+                <input type="checkbox" id="pegamento">
+                Pegamento
+            </label>
+
+            <label>Tiempo de cocción (minutos)</label>
+            <input type="number" id="tiempo" value="15">
+
+            <button onclick="cocinar()">👨‍🍳 Cocinar</button>
+            <button onclick="reiniciar()">🔄 Reiniciar</button>
+        </section>
+
+        <section class="resultado">
+            <h2>Resultado de la receta</h2>
+            <div id="imagen">🍪</div>
+            <p id="mensaje">Agrega ingredientes y presiona cocinar.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Proyecto educativo con HTML, CSS y JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
